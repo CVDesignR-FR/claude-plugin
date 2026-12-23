@@ -8,5 +8,9 @@
     "url": "https://cvdesignr.com"
   },
   "homepage": "https://faq.cvdesignr.com/docs/assistants-ia/english/",
+  "repository": "https://github.com/CVDesignR-FR/claude-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://cvdesignr.com/en/privacy-policy",
+  "icon": ".claude-plugin/icon.png",
   "keywords": ["resume", "cv", "job search", "career", "ats"]
 }
