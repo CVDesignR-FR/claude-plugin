@@ -12,7 +12,7 @@ Claude acts only on the resumes of the account you connect. Every change is save
 - **Create and edit**: create a resume (from a job offer or from a file you share), duplicate one, and add, change or move its content (bio, title, job sought, experiences, education, skills, languages, sections, template colors, fonts and spacing).
 - **Delete**: delete a whole resume, a section of a resume, or one item in it (an experience, a diploma, a skill, a language, an interest, an achievement, a reference or a link). Deleting a whole resume cannot be undone from the conversation. "Undo resume change" can also remove content that was just added.
 - **Fetch a web page**: "Link job offer to resume" opens the job offer URL you give it to read the offer. You can paste the offer text instead.
-- **Send data to an AI provider**: the ATS score and the job offer analysis send the resume and offer text to OpenAI, CVDesignR's AI subprocessor.
+- **Send data to an AI provider**: the ATS score and the job offer analysis send the resume and offer text to a third-party AI provider (OpenAI), as described in the privacy policy.
 
 It does **not** send emails or messages, publish or share your resume, make payments or purchases, or change who can access your account or your resumes.
 
