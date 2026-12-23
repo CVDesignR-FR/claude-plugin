@@ -1,0 +1,12 @@
+{
+  "name": "cvdesignr",
+  "version": "1.0.0",
+  "description": "Read, edit and lay out the resumes of your CVDesignR account. Can delete resumes and resume content.",
+  "author": {
+    "name": "CVDesignR",
+    "email": "support@cvdesignr.com",
+    "url": "https://cvdesignr.com"
+  },
+  "homepage": "https://faq.cvdesignr.com/docs/assistants-ia/english/",
+  "keywords": ["resume", "cv", "job search", "career", "ats"]
+}

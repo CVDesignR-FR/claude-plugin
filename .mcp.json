@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cvdesignr": {
+      "type": "http",
+      "url": "https://mcp.cvdesignr.com/mcp"
+    }
+  }
+}
